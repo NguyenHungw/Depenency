@@ -1,6 +1,10 @@
+using System.Text;
 using Microsoft.Extensions.DependencyInjection;
 using WithDI.Interfaces;
 using WithDI.Services;
+
+// Cài đặt encoding UTF-8 để hiển thị tiếng Việt trên Console (tránh bị lỗi dấu ?)
+Console.OutputEncoding = Encoding.UTF8;
 
 Console.WriteLine("╔══════════════════════════════════════════════════════════════╗");
 Console.WriteLine("║     PROJECT 2: CÓ DEPENDENCY INJECTION                      ║");
